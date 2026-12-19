@@ -1,9 +1,9 @@
 # The Homebrew cask for umage-ai/homebrew-tap. This copy is a TEMPLATE:
-# .github/workflows/publish-packages.yml replaces 2.0.0 and bed6fe89406d9dbf5a81102e49a2955c82a9bb9b4198342403b55af0d78f7b40 for each final release
+# .github/workflows/publish-packages.yml replaces 2.0.1 and a47e090cd13459be487b779a2ea43eb53dec21e32e14c6d63d38d88823ca579e for each final release
 # and pushes the result to the tap as Casks/codeshellmanager.rb.
 cask "codeshellmanager" do
-  version "2.0.0"
-  sha256 "bed6fe89406d9dbf5a81102e49a2955c82a9bb9b4198342403b55af0d78f7b40"
+  version "2.0.1"
+  sha256 "a47e090cd13459be487b779a2ea43eb53dec21e32e14c6d63d38d88823ca579e"
 
   url "https://github.com/umage-ai/CodeShellManager/releases/download/v#{version}/CodeShellManager-#{version}-macos-universal.dmg"
   name "CodeShellManager"
